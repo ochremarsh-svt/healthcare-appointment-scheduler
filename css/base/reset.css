@@ -1,0 +1,25 @@
+/* box-sizing reset for reliable element sizing dimensions */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* base body typography and smooth rendering scales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-background);
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+/* ensure intuitive media rendering configurations */
+img, picture, svg {
+    max-width: 100%;
+    display: block;
+}
+
+/* reset default input tracking frames */
+input, button, select, textarea {
+    font: inherit;
+}

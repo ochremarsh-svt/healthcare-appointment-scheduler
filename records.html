@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Records | CareScheduler</title>
+    <link rel="stylesheet" href="css\main.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="dashboard-layout">
+
+            <aside>
+                <nav class="sidebar-nav" aria-label="Main navigation">
+                    <a href="dashboard.html" class="nav-item">Overview</a>
+                    <a href="index.html" class="nav-item">Find Specialist</a>
+                    <a href="booking.html" class="nav-item">Book Session</a>
+                    <a href="records.html" class="nav-item">Medical Records</a>
+                </nav>
+            </aside>
+
+            <main>
+                <header class="directory-header" style="text-align: left; margin-bottom: 2rem;">
+                    <h1>Medical Records</h1>
+                    <p>Access your consultation summaries, laboratory diagnostics, and continuous care documentation.
+                    </p>
+                </header>
+
+                <section class="panel-card" aria-labelledby="records-heading">
+                    <div class="panel-header">
+                        <h2 id="records-heading">Available Case Documents</h2>
+                        <span class="badge badge--success">Verified Files</span>
+                    </div>
+
+                    <div class="records-list">
+
+                        <article class="record-item">
+                            <div class="record-icon-wrapper">
+                                <span class="record-icon" aria-hidden="true">DOC</span>
+                            </div>
+                            <div class="record-meta">
+                                <h3>Consultation Summary Report</h3>
+                                <p class="record-provider">Dr. Shine Tomimbang &bull; Clinical Operations Management</p>
+                                <p class="record-date">Issued: <time datetime=2026-06-10>June 10, 2026</time></p>
+                            </div>
+                            <div class="record-actions">
+                                <a href="#" class="btn btn--secondary btn--sm">View Full PDF</a>
+                            </div>
+                        </article>
+
+                        <article class="record-item">
+                            <div class="record-icon-wrapper" style="background-color: var(--color-primary-light);">
+                                <span class="record-icon" aria-hidden="true"
+                                    style="color: var(--color-primary-dark);">LAB</span>
+                            </div>
+                            <div class="record-meta">
+                                <h3>Systems DIagnostic Assessment Panel</h3>
+                                <p class="record-provider">Metro Diagnostics Laboratory Ltd.</p>
+                                <p class="record-date">Issued: <time datetime="2026-05-14">May 14, 2026</time></p>
+                            </div>
+                            <div class="record-actions">
+                                <a href="#" class="btn btn--secondary btn--sm">View Full PDF</a>
+                            </div>
+                        </article>
+
+                        <article class="record-item">
+                            <div class="record-icon-wrapper">
+                                <span class="record-icon" aria-hidden="true">DOC</span>
+                            </div>
+                            <div class="record-meta">
+                                <h3>Initial Intake & Assessment Narrative</h3>
+                                <p class="record-provider">Prof. Andrea Jayce &bull; Health Systems Architecture</p>
+                                <p class="record-date">Issued: <time datetime="2026-04-02">April 02, 2026</time></p>
+                            </div>
+                            <div class="record-actions">
+                                <a href="#" class="btn btn--secondary btn--sm">View Full PDF</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

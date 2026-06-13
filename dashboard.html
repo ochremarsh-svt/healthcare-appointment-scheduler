@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width , initial-scale=1.0">
+    <title>Patient Dashboaard | CareScheduler</title>
+    <link rel="stylesheet" href="css\main.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="dashboard-layout">
+
+            <aside>
+                <nav class="sidebar-nav" aria-label="Dashboard navigation">
+                    <a href="dashboard.html" class="nav-item nav-item--active">Overview</a>
+                    <a href="index.html" class="nav-item">Find Specialist</a>
+                    <a href="booking.html" class="nav-item">Book Session</a>
+                    <a href="records.html" class="nav-item">Medical Records</a>
+                </nav>
+            </aside>
+
+            <main>
+                <section class="metric-summary" aria-label="Account Summary Metrics">
+                    <div class="metric-card">
+                        <p>Total Appointments</p>
+                        <div class="metric-value">12</div>
+                    </div>
+                    <div class="metric-card">
+                        <p>Upcoming Bookings</p>
+                        <div class="metric-value" style="color: var(--color-primary);">1</div>
+                    </div>
+                    <div class="metric-card">
+                        <p>Completed Sessions</p>
+                        <div class="metric-value">11</div>
+                    </div>
+                </section>
+
+                <section class="panel-card" aria-labelledby="upcoming-heading">
+                    <div class="panel-header">
+                        <h2 id="upcoming-heading">Upcoming Appointments</h2>
+                        <a href="index.html" class="btn btn--primary"
+                            style="padding: 0.5rem 1rem; font-size: 0.85rem;">+ Schedule New</a>
+                    </div>
+
+                    <div class="appointment-list">
+                        <div class="appointment-row">
+                            <div class="appointment-details">
+                                <span class="badge badge--success">Confirmed</span>
+                                <div class="appointment-provider">Dr Shine Tomimbang</div>
+                                <div class="appointment-specialty"
+                                    style="font-size: 0.85rem; color: var(--color-primary-dark); font-weight: 600;">
+                                    Clinical Operations Management</div>
+                                <div class="appointment-schedule">
+                                    <time datetime="2026-06-25">June 25, 2026</time> at <time datetime="10:30">10:30
+                                        AM</time>
+                                </div>
+                            </div>
+                            <div class="appointment-actions">
+                                <a href="#" class="btn btn--secondary"
+                                    style="padding: 0.5rem; font-size: 0.85rem;">Reschedule</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

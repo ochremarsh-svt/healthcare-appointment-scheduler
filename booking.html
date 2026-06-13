@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Session | CareScheduler</title>
+    <link rel="stylesheet" href="css\main.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="dashboard-layout">
+
+            <aside>
+                <nav class="sidebar-nav" aria-label="Dashboard navigation">
+                    <a href="dashboard.html" class="nav-item nav-item--active">Overview</a>
+                    <a href="index.html" class="nav-item">Find Specialist</a>
+                    <a href="booking.html" class="nav-item">Book Session</a>
+                    <a href="records.html" class="nav-item">Medical Records</a>
+                </nav>
+            </aside>
+
+            <main>
+                <form class="booking-card" action="#" method="POST">
+                    <h1>Schedule Consultation</h1>
+                    <p class="sub-title">Reviewing scheduler matrices for Dr. Shine Tomimbang</p>
+
+                    <fieldset style="border: none;">
+                        <legend>
+                            <h2>Available Windows</h2>
+                        </legend>
+                        <div class="time-matrix" role="radiogroup" aria-label="Appointment times picker">
+
+                            <label class="slot-container">
+                                <input type="radio" name="appointment-time" value="0900">
+                                <span class="slot-tile">09:00 AM</span>
+                            </label>
+
+                            <label class="slot-container">
+                                <input type="radio" name="appointment-time" value="1030">
+                                <span class="slot-tile">10:30 AM</span>
+                            </label>
+
+                            <label class="slot-container">
+                                <input type="radio" name="appointment-time" value="1300" disabled>
+                                <span class="slot-tile">01:00 PM</span>
+                            </label>
+
+                            <label class="slot-container">
+                                <input type="radio" name="appointment-time" value="1430">
+                                <span class="slot-tile">2:30 PM</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <a href="index.html" class="btn btn--secondary">Cancel</a>
+                        <button type="submit" class="btn btn--primary">Confirm Reservation</button>
+                    </div>
+                </form>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

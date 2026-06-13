@@ -1,0 +1,28 @@
+:root {
+    /* oncea-medical core color */
+    --color-primmary: #0284c7;
+    --color-primary-hover: #0369a1;
+    --color-primary-light: #e0f2fe;
+    --color-primary-dark: #0369a1;
+
+    /* state palette tokens */
+    --color-success: #16a34a;
+    --color-success-bg: #dcfce7;
+    --color-danger: #dc2626;
+    --color-danger-bg: #fee2e2;
+
+    /* surfaces & structural borders */
+    --color-surface: #ffffff;
+    --color-background: #f8fafc;
+    --color-border: #94a3b8;
+
+    /* high-contrast text scales */
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --text-disabled: #94a3b8;
+
+    /* sizing utilities */
+    --radius-md: 8px;
+    --radius-sm: 6px;
+    --transition-smooth: all 0.2s ease-in-out;
+}
